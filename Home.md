@@ -4,4 +4,4 @@ Hola mundo!
 
 ### Para mayor información 
 
-E
+[Contact](https://github.com/Zeycko/avengers/wiki/contact)
